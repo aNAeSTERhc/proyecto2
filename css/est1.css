@@ -1,0 +1,28 @@
+*{
+    margin: 5px;
+    padding: 10px;
+    border: 0px;
+}
+body{
+    background-color: pink;
+    padding: 2px;
+}
+header{
+    background-color: thistle;
+    width: auto;
+    height: 50px;
+}
+nav{
+    background-color: ghostwhite;
+}
+section{
+    background-color: antiquewhite;
+    width: auto;
+    height: 100px;
+}
+aside{
+    background-color: hotpink;
+}
+footer{
+    background-color: darksalmon;
+}
